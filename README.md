@@ -1,6 +1,6 @@
 # RollGain
 
-This repository accompanies the RollGain paper, *Exploiting Ethereum Rollback Semantics: Profit-Driven Attack Synthesis and Off-Chain Misinterpretation Testing*. It contains the benchmark datasets and a standalone off-chain trace-analysis module.
+This repository accompanies the RollGain paper, *Exploiting Ethereum Rollback Semantics: Profit-Driven Attack Synthesis and Off-Chain Misinterpretation Testing*. It contains the benchmark datasets and a standalone off-chain trace-analysis module. Attack synthesis and PoC-generation components are not included in this release. Their publication will be considered separately after security and misuse review.
 
 - [Dataset](dataset/) — 43 profitable-contract samples and 14 honeypot and trap-behavior samples.
 - [Off-chain trace analysis](off-chain/) — labels committed and reverted calls from EVM call traces.

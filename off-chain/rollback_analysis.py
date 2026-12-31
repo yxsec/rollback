@@ -107,8 +107,9 @@ if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     source = parser.add_mutually_exclusive_group(required=True)
     source.add_argument("--file", type=Path)
-    source.add_argument("--tx", help="Transaction hash. Set ROLLGAIN_RPC_URL.")
+    source.add_argument("--tx", help="Transaction hash to trace")
     parser.add_argument("--status", choices=[0, 1], type=int)
+    parser.add_argument("--rpc-url", help="RPC endpoint for --tx. Falls back to the ROLLGAIN_RPC_URL environment variable.")
     parser.add_argument("--svg", type=Path, help="Write the annotated call tree as SVG")
     parser.add_argument("--png", type=Path, help="Write the annotated call tree as PNG")
     args = parser.parse_args()
@@ -119,9 +120,10 @@ if __name__ == "__main__":
         raw = json.loads(args.file.read_text(encoding="utf-8"))
         result = analyze_call_trace(raw, args.status)
     else:
-        if args.status is not None or not os.getenv("ROLLGAIN_RPC_URL"):
-            parser.error("--tx requires ROLLGAIN_RPC_URL and reads status from the receipt")
-        result = trace_transaction(os.environ["ROLLGAIN_RPC_URL"], args.tx)
+        rpc_url = args.rpc_url or os.getenv("ROLLGAIN_RPC_URL")
+        if args.status is not None or not rpc_url:
+            parser.error("--tx requires --rpc-url or the ROLLGain RPC environment variable")
+        result = trace_transaction(rpc_url, args.tx)
     if args.svg or args.png:
         status_label = "unknown" if result["receiptStatus"] is None else str(result["receiptStatus"])
         lines = ["digraph calltree {", "graph [rankdir=TB, bgcolor=white, nodesep=0.12, ranksep=0.28, pad=0.18, size=\"24,16\", ratio=compress, labelloc=t, labeljust=l, fontsize=12, label=\"Receipt status {} | {} rollback | {} committed / {} reverted\"];".format(
