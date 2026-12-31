@@ -1,0 +1,45 @@
+{
+  "txHash": "0xd93e02599523b322647017c263067c823ea3170966419bec80604c09458c3ca0",
+  "trace": {
+    "from": "0xf39fd6e51aad88f6f4ce6ab8827279cfffb92266",
+    "gas": "0x74bf8",
+    "gasUsed": "0xff63",
+    "to": "0xe7f1725e7734ce288f8367e1bb143e90bb3f0512",
+    "input": "0xf5c13876000000000000000000000000cf7ed3acca5a467e9e704c703e8d87f634fb0fc90000000000000000000000000165878a594ca255338adfa4d48449f69242eb8f",
+    "calls": [
+      {
+        "from": "0xe7f1725e7734ce288f8367e1bb143e90bb3f0512",
+        "gas": "0x702a1",
+        "gasUsed": "0x1a04",
+        "to": "0xcf7ed3acca5a467e9e704c703e8d87f634fb0fc9",
+        "input": "0x",
+        "value": "0x4a03ce68d215555",
+        "type": "CALL"
+      },
+      {
+        "from": "0xe7f1725e7734ce288f8367e1bb143e90bb3f0512",
+        "gas": "0x6bdb6",
+        "gasUsed": "0x8a",
+        "to": "0x0165878a594ca255338adfa4d48449f69242eb8f",
+        "input": "0x",
+        "output": "0x08c379a00000000000000000000000000000000000000000000000000000000000000020000000000000000000000000000000000000000000000000000000000000001d52656a6563744554483a2063616e6e6f74207265636569766520455448000000",
+        "error": "execution reverted",
+        "revertReason": "RejectETH: cannot receive ETH",
+        "value": "0x4a03ce68d215555",
+        "type": "CALL"
+      },
+      {
+        "from": "0xe7f1725e7734ce288f8367e1bb143e90bb3f0512",
+        "gas": "0x69b23",
+        "gasUsed": "0x744",
+        "to": "0xcf7ed3acca5a467e9e704c703e8d87f634fb0fc9",
+        "input": "0x",
+        "value": "0x4a03ce68d215555",
+        "type": "CALL"
+      }
+    ],
+    "value": "0xde0b6b3a7640000",
+    "type": "CALL"
+  },
+  "receiptStatus": 1
+}

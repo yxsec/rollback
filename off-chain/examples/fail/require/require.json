@@ -1,0 +1,27 @@
+{
+  "txHash": "0x388e52433e23d6c108daf146f3e4b5d560775086e9de28f2baad5e0b9a093e99",
+  "trace": {
+    "from": "0xf39fd6e51aad88f6f4ce6ab8827279cfffb92266",
+    "gas": "0x74d68",
+    "gasUsed": "0xe881",
+    "to": "0x5fbdb2315678afecb367f032d93f642f64180aa3",
+    "input": "0x21b1452f000000000000000000000000cf7ed3acca5a467e9e704c703e8d87f634fb0fc9",
+    "output": "0x08c379a00000000000000000000000000000000000000000000000000000000000000020000000000000000000000000000000000000000000000000000000000000001f5472696767657256617269616e74733a2072657175697265206661696c656400",
+    "error": "execution reverted",
+    "revertReason": "TriggerVariants: require failed",
+    "calls": [
+      {
+        "from": "0x5fbdb2315678afecb367f032d93f642f64180aa3",
+        "gas": "0x70241",
+        "gasUsed": "0x5cd0",
+        "to": "0xcf7ed3acca5a467e9e704c703e8d87f634fb0fc9",
+        "input": "0x",
+        "value": "0xde0b6b3a7640000",
+        "type": "CALL"
+      }
+    ],
+    "value": "0xde0b6b3a7640000",
+    "type": "CALL"
+  },
+  "receiptStatus": 0
+}

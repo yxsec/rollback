@@ -1,0 +1,45 @@
+{
+  "txHash": "0x5a26bc79de11cb970b9506652fbbedcc283b8e071f18111f8e3d7077d3ed21af",
+  "trace": {
+    "from": "0xf39fd6e51aad88f6f4ce6ab8827279cfffb92266",
+    "gas": "0x74bf8",
+    "gasUsed": "0x12588",
+    "to": "0xe7f1725e7734ce288f8367e1bb143e90bb3f0512",
+    "input": "0x2fa69777000000000000000000000000cf7ed3acca5a467e9e704c703e8d87f634fb0fc9000000000000000000000000cf7ed3acca5a467e9e704c703e8d87f634fb0fc9",
+    "calls": [
+      {
+        "from": "0xe7f1725e7734ce288f8367e1bb143e90bb3f0512",
+        "gas": "0x702df",
+        "gasUsed": "0x5cd0",
+        "to": "0xcf7ed3acca5a467e9e704c703e8d87f634fb0fc9",
+        "input": "0x",
+        "value": "0x6f05b59d3b20000",
+        "type": "CALL"
+      },
+      {
+        "from": "0xe7f1725e7734ce288f8367e1bb143e90bb3f0512",
+        "gas": "0x69ca6",
+        "gasUsed": "0x111",
+        "to": "0xcf7ed3acca5a467e9e704c703e8d87f634fb0fc9",
+        "input": "0xa9cc4718",
+        "output": "0x08c379a0000000000000000000000000000000000000000000000000000000000000002000000000000000000000000000000000000000000000000000000000000000184d6f636b5461726765743a20616c77617973206661696c730000000000000000",
+        "error": "execution reverted",
+        "revertReason": "MockTarget: always fails",
+        "value": "0x0",
+        "type": "CALL"
+      },
+      {
+        "from": "0xe7f1725e7734ce288f8367e1bb143e90bb3f0512",
+        "gas": "0x677c3",
+        "gasUsed": "0x744",
+        "to": "0xcf7ed3acca5a467e9e704c703e8d87f634fb0fc9",
+        "input": "0x",
+        "value": "0x6f05b59d3b20000",
+        "type": "CALL"
+      }
+    ],
+    "value": "0xde0b6b3a7640000",
+    "type": "CALL"
+  },
+  "receiptStatus": 1
+}
